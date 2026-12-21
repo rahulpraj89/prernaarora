@@ -1,15 +1,18 @@
 :root {
-  --bg: #faf8f5;
-  --band: #f2eee8;
-  --ink: #1d1b19;
-  --muted: #5f5a54;
-  --line: #e2dcd3;
-  --accent: #a8334f;        /* raspberry, echoes her CV */
+  --bg: #f9f8f4;
+  --band: #eef0ea;
+  --ink: #1d1f1c;
+  --muted: #585c56;
+  --line: #dfe1d8;
+  --accent: #a8334f;        /* raspberry */
   --accent-soft: #f6e4e8;
+  --hi: #5f8a6e;            /* sage highlight */
+  --hi-soft: #e1ece4;
+  --hi-ink: #3c6149;
   --strong: #a8334f;
   --partial: #c9822b;
-  --none: #3d7d74;
-  --profiled: #6b7690;
+  --none: #5f8a6e;
+  --profiled: #848a83;
   --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --radius: 10px;
@@ -33,7 +36,7 @@ h3 { font-size: 1.3rem; }
 .section-lede { max-width: 720px; color: var(--muted); font-size: 1.05rem; }
 
 /* Nav */
-.nav { position: sticky; top: 0; z-index: 10; background: rgba(250, 248, 245, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav { position: sticky; top: 0; z-index: 10; background: rgba(249, 248, 244, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
 .brand { font-family: var(--serif); font-size: 1.25rem; color: var(--ink); text-decoration: none; }
 .nav nav { display: flex; gap: 24px; }
@@ -72,7 +75,7 @@ h3 { font-size: 1.3rem; }
 #tree { display: block; min-width: 700px; width: 100%; height: auto; }
 #tree .axis line { stroke: var(--line); }
 #tree .axis text { font: 500 11px var(--sans); fill: var(--muted); }
-#tree .link { fill: none; stroke: #cfc7bc; stroke-width: 1.5; }
+#tree .link { fill: none; stroke: #cfd2c8; stroke-width: 1.5; }
 #tree .link.on { stroke: var(--ink); stroke-width: 2; }
 #tree .node { cursor: pointer; outline: none; }
 #tree .node circle { stroke: #fff; stroke-width: 2; transition: r .15s; }
@@ -162,9 +165,9 @@ a.award:hover { background: var(--accent); color: #fff; }
 .gallery figcaption { font-size: 0.86rem; color: var(--muted); margin-top: 8px; }
 
 /* Contact */
-.contact { background: var(--ink); color: #f3efe9; border-top: 0; }
+.contact { background: var(--ink); color: #eff1ea; border-top: 0; }
 .contact h2 { color: #fff; }
-.contact p { color: #cfc8bf; max-width: 620px; }
+.contact p { color: #c5cbc2; max-width: 620px; }
 .contact a { color: #fff; }
 .contact-lines { line-height: 1.8; }
 .footer { padding: 28px 24px; color: var(--muted); font-size: 0.82rem; }
@@ -226,11 +229,11 @@ a.award:hover { background: var(--accent); color: #fff; }
 .spike-tabs .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .spike-tabs .chip:disabled { opacity: .4; cursor: not-allowed; }
 .spike-svg { display: block; width: 100%; height: auto; margin: 6px 0 2px; overflow: visible; }
-.spike-base { fill: #efebe5; }
-.dom { fill: #e1dbd2; }
+.spike-base { fill: #eeefe8; }
+.dom { fill: #dfe1d6; }
 .dom.rbd { fill: #f0cfd8; }
-.dom.ntd { fill: #e6e0d7; }
-.dom.fp, .dom.hr, .dom.tm { fill: #d6dbe4; }
+.dom.ntd { fill: #e6e8de; }
+.dom.fp, .dom.hr, .dom.tm { fill: #d6dccf; }
 .dom-label { font: 600 10px var(--sans); fill: var(--muted); text-anchor: middle; pointer-events: none; }
 .cleave { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 2 2; }
 .half { font: 500 10.5px var(--sans); fill: var(--muted); text-anchor: middle; }
@@ -338,7 +341,10 @@ main p, main li, main dd, .tree-detail, .spike { text-align: justify; hyphens: a
 .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 @media (max-width: 720px) {
   .menu-btn { display: flex; }
-  .nav nav.open { display: flex; flex-direction: column; gap: 0; position: absolute; left: 0; right: 0; top: 60px; padding: 8px 24px 16px; background: rgba(250, 248, 245, 0.98); border-bottom: 1px solid var(--line); box-shadow: 0 12px 24px rgba(29, 27, 25, .06); }
+  .nav nav.open { display: flex; flex-direction: column; gap: 0; position: absolute; left: 0; right: 0; top: 60px; padding: 8px 24px 16px; background: rgba(249, 248, 244, 0.98); border-bottom: 1px solid var(--line); box-shadow: 0 12px 24px rgba(28, 36, 32, .06); }
   .nav nav.open a { padding: 12px 0; font-size: 1rem; color: var(--ink); border-bottom: 1px solid var(--line); }
   .nav nav.open a:last-child { border-bottom: 0; }
 }
+
+/* Sage highlights */
+.case-tag { color: var(--hi-ink); background: var(--hi-soft); }
