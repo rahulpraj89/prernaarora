@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dr. Prerna Arora — Curriculum Vitae (Academic)</title>
+<!-- Source for assets/cv.pdf. Render with: tools/build-cv.sh
+     The publication list is filled from js/data.js, so it matches the website. -->
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cv.css">
+<style>
+  .pubs { counter-reset: pub; list-style: none; padding-left: 0; }
+  .pubs li { counter-increment: pub; display: grid; grid-template-columns: 22px 1fr; gap: 4px; margin: 5px 0; line-height: 1.48; break-inside: avoid; }
+  .two { break-inside: avoid; }
+  .pubs li::before { content: counter(pub) "."; color: var(--muted); font-size: 8.2pt; text-align: right; padding-right: 4px; }
+  .pubs .t { font-weight: 500; }
+  .pubs .a, .pubs .v { color: var(--muted); }
+  .pubs .c { color: var(--accent); font-size: 7.8pt; white-space: nowrap; }
+  h3.sub { font-family: 'Inter', sans-serif; font-size: 8.9pt; font-weight: 600; margin: 8px 0 2px; }
+  .rows div { grid-template-columns: 78px 1fr; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Dr. Prerna Arora</h1>
+    <div class="tagline">Dr. rer. nat. · Virologist · Curriculum Vitae</div>
+  </div>
+  <div class="contact">
+    Institute of Virology, University of Veterinary Medicine Hannover<br>
+    Bünteweg 17, 30559 Hannover, Germany<br>
+    <b>prerna.arora@tiho-hannover.de</b> · linkedin.com/in/aroraprerna
+  </div>
+</header>
+
+<section class="profile">
+  <h2>Research focus</h2>
+  <p>Virus–host interactions of influenza A virus and SARS-CoV-2: how viruses enter cells, how emerging variants escape therapeutic antibodies and vaccine-induced immunity, and animal-free primary cell, ex vivo and organoid infection models in line with the 3R principles.</p>
+  <div class="kpis">
+    <div class="kpi"><b>38</b><span>peer-reviewed publications</span></div>
+    <div class="kpi"><b>22</b><span>as first or shared first author; 1 as corresponding author</span></div>
+    <div class="kpi"><b>3,200+</b><span>citations (Google Scholar)</span></div>
+    <div class="kpi"><b>22</b><span>h-index; i10-index 31</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Academic positions</h2>
+  <div class="role">
+    <div class="role-head"><h3>Staff Scientist</h3><span class="when">Mar 2025 – present</span></div>
+    <div class="org">Institute of Virology, University of Veterinary Medicine Hannover, Foundation (TiHo)</div>
+    <ul><li>Primary cell, ex vivo and organoid infection models for influenza A virus, including bovine udder organoids and H5N1.</li></ul>
+  </div>
+  <div class="role">
+    <div class="role-head"><h3>Postdoctoral Scientist</h3><span class="when">Sep 2020 – Feb 2025</span></div>
+    <div class="org">Infection Biology Unit, German Primate Center – Leibniz Institute for Primate Research (DPZ), Göttingen</div>
+    <ul><li>Host cell entry, entry inhibitors and antibody neutralisation of SARS-CoV-2 variants in VSV-based pseudovirus systems.</li></ul>
+  </div>
+  <div class="role">
+    <div class="role-head"><h3>Doctoral Researcher</h3><span class="when">Jul 2017 – Aug 2020</span></div>
+    <div class="org">German Primate Center (DPZ) / University of Göttingen</div>
+    <ul><li>A production system for influenza A virus defective interfering particles (DIPs) and their antiviral activity.</li></ul>
+  </div>
+  <div class="role">
+    <div class="role-head"><h3>Earlier research</h3><span class="when">Jan 2016 – Jun 2017</span></div>
+    <div class="rows">
+      <div><span class="y">2017</span><span><b>Research Intern</b>, Research Center for Emerging Infections and Zoonoses (RIZ), Hannover: respiratory zoonotic virus infections in vitro and ex vivo</span></div>
+      <div><span class="y">2016–17</span><span><b>Master’s thesis</b>, Max Planck Institute for Dynamics of Complex Technical Systems, Magdeburg: MDCK cells persistently infected with influenza A virus</span></div>
+      <div><span class="y">2016</span><span><b>Working Student</b>, Flensburg University of Applied Sciences: fermentation optimisation by design of experiments (DOE)</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="rows">
+    <div><span class="y">2017–2020</span><span><b>Dr. rer. nat.</b>, emerging infectious diseases, University of Göttingen / German Primate Center; <i>magna cum laude</i></span></div>
+    <div><span class="y">2015–2017</span><span><b>M.Sc. Biotechnology and Process Engineering</b>, Flensburg University of Applied Sciences; 1.4 (very good)</span></div>
+    <div><span class="y">2010–2014</span><span><b>B.Tech. Biotechnology</b>, GITAM University, Visakhapatnam, India; A+</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Methods</h2>
+  <div class="caps">
+    <div class="cap"><h3>Cell and tissue culture</h3>
+      <p>Organoid culture, isolation and culture of primary cells, ex vivo tissue, generation of stable cell lines, infection models.</p></div>
+    <div class="cap"><h3>Virological and molecular assays</h3>
+      <p>VSV-based pseudotype production, neutralisation, foci and plaque assays, cell–cell fusion assays, cloning, gene transfer, PCR and real-time PCR.</p></div>
+    <div class="cap"><h3>Analytics and data</h3>
+      <p>ELISA, flow cytometry and FACS, immunofluorescence microscopy; GraphPad Prism, SigmaPlot, Origin Pro; design of experiments (DOE).</p></div>
+    <div class="cap"><h3>Languages</h3>
+      <p>English (fluent), German (very good), Hindi, Odia and Telugu (fluent), Malayalam (intermediate).</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Supervision, funding &amp; communication</h2>
+  <div class="rows">
+    <div><span class="y">Supervision</span><span>Guidance of Master’s students through their research projects</span></div>
+    <div><span class="y">Funding</span><span>Writing of grant applications</span></div>
+    <div><span class="y">Writing</span><span>38 peer-reviewed papers, 22 as first or shared first author, 1 as corresponding author</span></div>
+    <div><span class="y">Collaboration</span><span>Collaborative research projects with clinical and academic partners, reflected in 15 co-authored papers</span></div>
+    <div><span class="y">Presenting</span><span>Talks and posters at many national and international conferences</span></div>
+  </div>
+</section>
+
+<div class="two">
+  <section>
+    <h2>Awards &amp; honours</h2>
+    <div class="rows">
+      <div><span class="y">2023</span><span>Postdoctoral Award in Virology, Robert Koch Foundation</span></div>
+      <div><span class="y">2022</span><span>Travel Grant, NSV 2022, UK International Coronavirus Network</span></div>
+      <div><span class="y">2020</span><span>PhD Thesis Award, DPZ Sponsorship Society</span></div>
+      <div><span class="y">2016</span><span>DAAD Prize for Outstanding Achievements of Foreign Students</span></div>
+    </div>
+  </section>
+  <section>
+    <h2>Memberships &amp; service</h2>
+    <div class="rows">
+      <div><span class="y">Since 2022</span><span>Society for Virology (Gesellschaft für Virologie, GfV)</span></div>
+      <div><span class="y">2019</span><span>Organising General Secretary, public lecture by Dr. Shashi Tharoor, Göttingen</span></div>
+    </div>
+  </section>
+</div>
+
+<section>
+  <h2>Publications <span style="font-family:Inter;font-weight:400;font-size:8.5pt;color:var(--muted)">(peer-reviewed; * shared first authorship; citation counts from Google Scholar, December 2026)</span></h2>
+  <h3 class="sub" id="h-own"></h3>
+  <ol class="pubs" id="pubs-own"></ol>
+  <h3 class="sub" id="h-co"></h3>
+  <ol class="pubs" id="pubs-co"></ol>
+</section>
+
+<script src="../js/data.js"></script>
+<script>
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const item = (p) => `<li><span>${esc(p.authors).replace(/Arora P\*?/g, (m) => `<b>${m}</b>`)}. <span class="t">${esc(p.title)}.</span>
+    <i class="v">${esc(p.venue || '')}</i>${p.year ? ' ' + p.year : ''}${p.ref ? ';' + esc(p.ref) : ''}.${p.cites ? ` <span class="c">${p.cites.toLocaleString('en')} citations</span>` : ''}</span></li>`;
+  const byDate = (a, b) => b.year - a.year;
+  const own = SITE.papers.filter((p) => p.role !== 'coauthor').sort(byDate);
+  const co = SITE.papers.filter((p) => p.role === 'coauthor').sort(byDate);
+  document.getElementById('h-own').textContent = `First, shared first and corresponding author (${own.length})`;
+  document.getElementById('h-co').textContent = `Co-author (${co.length})`;
+  document.getElementById('pubs-own').innerHTML = own.map(item).join('');
+  document.getElementById('pubs-co').innerHTML = co.map(item).join('');
+  document.getElementById('pubs-co').style.counterReset = `pub ${own.length}`;
+</script>
+</body>
+</html>

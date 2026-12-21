@@ -1,0 +1,5 @@
+.claude/
+.DS_Store
+tests/private-patterns.txt
+# Superseded by assets/cv-academic.pdf; not linked from the site
+assets/cv.pdf
