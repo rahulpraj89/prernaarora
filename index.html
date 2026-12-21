@@ -23,7 +23,8 @@
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top">Prerna Arora</a>
-      <nav aria-label="Sections">
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav aria-label="Sections" id="site-nav">
         <a href="#expertise">Expertise</a>
         <a href="#awards">Awards</a>
         <a href="#variants">Variants</a>
@@ -38,12 +39,12 @@
     <!-- Hero -->
     <section class="hero wrap">
       <div class="hero-text">
-        <p class="eyebrow">Virologist · Antibody &amp; vaccine evaluation · Animal-free models</p>
+        <p class="eyebrow">Virologist · Antibody &amp; vaccine evaluation</p>
         <h1>Dr. Prerna Arora</h1>
         <p class="lede">I build the assays that show whether antibodies and vaccines still work against a new virus variant, and the animal-free models to test them in.</p>
         <p class="bio">At the German Primate Center I profiled more than 25 SARS-CoV-2 lineages for cell entry and escape from therapeutic antibodies and vaccine-induced immunity, typically publishing within months of a variant first being sequenced. Today, as Staff Scientist at the Institute of Virology, University of Veterinary Medicine Hannover, I develop primary cell and organoid infection models for influenza A viruses, including H5N1.</p>
         <div class="links">
-          <a class="btn" href="assets/cv-industry.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a class="btn primary" href="assets/cv-industry.pdf" target="_blank" rel="noopener">CV (PDF)</a>
           <a class="btn" href="https://scholar.google.com/citations?user=CTngtZgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
           <a class="btn" href="https://www.linkedin.com/in/aroraprerna" target="_blank" rel="noopener">LinkedIn</a>
         </div>
@@ -139,7 +140,7 @@
     </section>
 
     <!-- Case studies -->
-    <section id="cases">
+    <section id="cases" class="band">
       <div class="wrap">
         <p class="eyebrow">Case studies</p>
         <h2>Problems I have solved</h2>
@@ -179,7 +180,7 @@
     </section>
 
     <!-- Variant escape tree -->
-    <section id="variants" class="band">
+    <section id="variants">
       <div class="wrap">
         <p class="eyebrow">Interactive</p>
         <h2>Following the pandemic, variant by variant</h2>
@@ -233,7 +234,7 @@
     </section>
 
     <!-- Gallery (placeholders) -->
-    <section id="gallery">
+    <section id="gallery" class="band">
       <div class="wrap">
       <p class="eyebrow">Gallery</p>
       <h2>In the lab and on the road</h2>

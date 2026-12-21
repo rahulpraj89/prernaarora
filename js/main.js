@@ -107,6 +107,18 @@
     }, 2200);
   });
 
+  // Phone menu
+  const menuBtn = $('menu-btn');
+  const siteNav = $('site-nav');
+  const setMenu = (open) => {
+    siteNav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menuBtn.addEventListener('click', () => setMenu(!siteNav.classList.contains('open')));
+  siteNav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
   // Case-study paper links
   const byId = Object.fromEntries(S.papers.map((p) => [p.id, p]));
   document.querySelectorAll('.case-link[data-paper]').forEach((a) => { a.href = paperUrl(byId[a.dataset.paper]); });
